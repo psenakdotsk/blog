@@ -1,0 +1,6 @@
+<nav class="inline">
+    Ján Pšenák (but blog)<span class="vl"></span>
+    {% for item in menu %}
+      <a href="{{ item.url }}" {% if page.url == item.url %}class="selected"{% endif %}>{{ item.title }}</a><span class="vl"></span>
+    {% endfor %}
+</nav>
